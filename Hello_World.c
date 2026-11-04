@@ -1,7 +1,16 @@
 #include <stdio.h>
 
-int main(void)
+int main(void) 
 {
-    printf("Hello, World, ich bin's Liebentritt Luca!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!\n");
+    printf("Hallo, ich bins!");
+    printf("Hallo, ich bins!\n");
     return 0;
 }
